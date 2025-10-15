@@ -3273,3 +3273,73 @@ body:not(.is-touch) .tiles article:hover .content {
 			}
 
 		}
+
+/* Responsive thiết kế cho mọi thiết bị */
+
+/* Thiết lập mặc định */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media screen and (max-width: 1024px) {
+  header h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .tiles {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .tiles article {
+    width: 100%;
+  }
+
+  nav#menu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #footer .fields {
+    flex-direction: column;
+  }
+
+  #footer .field.half {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  body {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+
+  .tiles article {
+    margin-bottom: 20px;
+  }
+}
